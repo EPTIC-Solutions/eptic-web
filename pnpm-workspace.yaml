@@ -6,7 +6,7 @@ allowBuilds:
   workerd: true
 catalog:
   vite: npm:@voidzero-dev/vite-plus-core@1.4.0
-  vite-plus: 1.4.0
+  vite-plus: 1.5.1
 overrides:
   vite@*: "catalog:"
   # Security patches for transitive deps (both only run at build time)
